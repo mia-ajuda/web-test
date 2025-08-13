@@ -11,6 +11,7 @@ import { TimelinePage } from '../ui/pages/TimelinePage';
 import { FeedbacksPage } from '../ui/pages/FeedbacksPage';
 import { ProfilePage } from '../ui/pages/ProfilePage';
 import { HelpPage } from '../ui/pages/HelpPage';
+import { RegisterWizard } from '../ui/pages/register/RegisterWizard';
 
 export function AppRoutes() {
   return (
@@ -25,6 +26,7 @@ export function AppRoutes() {
   <Route path="feedbacks" element={<FeedbacksPage />} />
   <Route path="perfil" element={<ProfilePage />} />
   <Route path="ajuda" element={<HelpPage />} />
+  <Route path="register" element={<RegisterWizard />} />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>

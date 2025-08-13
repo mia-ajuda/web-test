@@ -8,7 +8,7 @@ interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 
 export const Button = forwardRef<HTMLButtonElement, ButtonProps>(
   ({ className, variant = 'primary', loading, disabled, children, ...rest }, ref) => {
-    const base = 'inline-flex items-center justify-center rounded-md text-sm font-medium focus:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 transition-colors h-11 px-5';
+  const base = 'inline-flex items-center justify-center rounded-lg text-sm font-semibold tracking-wide uppercase focus:outline-none focus-visible:ring-4 focus-visible:ring-primaria/20 transition-colors h-11 px-6 shadow-sm';
     const variants: Record<string, string> = {
       primary: 'bg-primaria text-white hover:bg-primaria/90 focus-visible:ring-primaria disabled:bg-primaria/50',
       secondary: 'bg-white text-preto border border-preto/10 hover:bg-preto/5 focus-visible:ring-primaria',
