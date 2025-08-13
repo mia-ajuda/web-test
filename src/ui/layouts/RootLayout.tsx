@@ -40,7 +40,7 @@ export function RootLayout() {
       )}
       <div className="flex-1 flex flex-col min-w-0">
         <header className="flex items-center gap-4 px-4 md:px-6 py-4 bg-white shadow-sm">
-          <div className="flex items-center gap-2">
+          {user && <div className="flex items-center gap-2">
             <button
               className="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-md hover:bg-preto/5"
               onClick={() => setSidebarOpen((v) => !v)}
@@ -57,7 +57,7 @@ export function RootLayout() {
                 {sidebarCollapsed ? 'chevron_right' : 'chevron_left'}
               </span>
             </button>
-          </div>
+          </div>}
           <Link to="/" className="flex items-center gap-2">
             <Logo />
             <span className="text-xl font-semibold text-primaria">Mia Ajuda</span>
