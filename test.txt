@@ -1,0 +1,1 @@
+Crie a estrutura do projecto react utilizando as melhores praticas e as versoes mais atuais e estaveis de cada versao, alem disso utilize tailwind, yarn e react router
