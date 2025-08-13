@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-primaria: #4b8ab9;
+  --color-preto: #353535;
+  --color-background: #f2f2f7;
+}
+
+body { @apply bg-background text-preto; }
